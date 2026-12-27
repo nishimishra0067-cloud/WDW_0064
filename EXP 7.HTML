@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 15px;
+        }
+
+        .container {
+            border: 2px solid gray;
+            padding: 5px;
+            height: 95px;
+        }
+
+        header {
+            display: block;
+            background-color: lightgray;
+            text-align: center;
+            padding: 8px;
+            margin-bottom: 8px;
+        }
+
+        .website {
+            color: red;
+        }
+
+        nav a {
+            display: inline-block;
+            padding: 5px;
+            margin: 3px;
+            text-decoration: none;
+            color: black;
+            font-size: 12px;
+        }
+
+        .menu1 a {
+            background-color: lightblue;
+        }
+
+        .menu2 a {
+            background-color: lightgreen;
+        }
+
+        .menu1 {
+            float: left;
+        }
+
+        .menu2 {
+            float: left;
+        }
+
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            My <span class="website">Website</span> Navigation
+        </header>
+
+        <nav class="menu1">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="clear"></div>
+
+        <nav class="menu2">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </nav>
+
+        <div class="clear"></div>
+
+    </div>
+
+</body>
+</html>
