@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nested and Responsive Table</title>
+
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+        }
+
+        .responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .nested {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Nested Table</h2>
+
+    <div class="responsive">
+
+        <table>
+
+            <tr>
+                <th>Student Name</th>
+                <th>Subjects</th>
+                <th>City</th>
+            </tr>
+
+            <tr>
+                <td>Rahul</td>
+
+                <td>
+                    <table class="nested">
+                        <tr>
+                            <th>Subject</th>
+                            <th>Marks</th>
+                        </tr>
+
+                        <tr>
+                            <td>Maths</td>
+                            <td>90</td>
+                        </tr>
+
+                        <tr>
+                            <td>English</td>
+                            <td>85</td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td>Delhi</td>
+            </tr>
+
+            <tr>
+                <td>Priya</td>
+                <td>Computer</td>
+                <td>Ghaziabad</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>

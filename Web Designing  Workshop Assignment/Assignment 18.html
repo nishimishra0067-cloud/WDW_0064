@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Admission Page</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        main {
+            background-color: white;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            padding: 7px;
+            margin-top: 5px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <h2>Student Admission Form 2026</h2>
+    </header>
+
+    <main>
+
+        <section>
+
+            <h2>Available Courses</h2>
+
+            <table>
+
+                <caption>Course Details</caption>
+
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Duration</th>
+                        <th>Fees</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>B.Tech CSE</td>
+                        <td>4 Years</td>
+                        <td>90000</td>
+                    </tr>
+
+                    <tr>
+                        <td>B.Tech ECE</td>
+                        <td>4 Years</td>
+                        <td>85000</td>
+                    </tr>
+
+                    <tr>
+                        <td>BCA</td>
+                        <td>3 Years</td>
+                        <td>45000</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section>
+
+            <h2>Admission Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Student Name:</label>
+                    <input type="text" id="name"
+                           name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email"
+                           name="email" required>
+
+                    <label for="phone">Mobile Number:</label>
+                    <input type="tel" id="phone"
+                           name="phone"
+                           pattern="[0-9]{10}" required>
+
+                    <label for="course">Select Course:</label>
+
+                    <select id="course" name="course" required>
+                        <option value="">Select Course</option>
+                        <option>B.Tech CSE</option>
+                        <option>B.Tech ECE</option>
+                        <option>BCA</option>
+                    </select>
+
+                    <label for="address">Address:</label>
+
+                    <textarea id="address" name="address"
+                              rows="4" cols="30"
+                              required></textarea>
+
+                    <br><br>
+
+                    <button type="submit">Submit Application</button>
+
+                    <button type="reset">Reset Form</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>

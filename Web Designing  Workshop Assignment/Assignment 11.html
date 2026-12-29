@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessibility in HTML</title>
+</head>
+<body>
+
+    <a href="#main">Skip to Main Content</a>
+
+    <h1>Accessible Web Page</h1>
+
+    <main id="main">
+
+        <h2>Welcome to My Website</h2>
+
+        <img src="image.jpg"
+             alt="A beautiful nature image"
+             width="200">
+
+        <form aria-label="Search Form">
+
+            <label for="search">Search:</label>
+
+            <input type="text" id="search"
+                   aria-label="Enter search text">
+
+            <button type="submit"
+                    aria-label="Submit search">
+                Search
+            </button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>
